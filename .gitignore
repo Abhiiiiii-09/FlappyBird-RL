@@ -1,0 +1,10 @@
+
+.venv/
+venv/
+runs/
+__pycache__/
+*.pyc
+*.pth
+*.pt
+*.ckpt
+.vscode/
